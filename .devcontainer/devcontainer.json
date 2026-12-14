@@ -3,6 +3,10 @@
 {
 	"name": "DMLA Dev",
 	"image": "dmlateam/multi-vector-industry-challenge-2026",
+	"postAttachCommand": "cp /home/dmlauser/.dmla/eula.md ${containerWorkspaceFolder}/eula.md && echo 'Please check our End User License Agreement (eula.md) before using DMLA!'",
+	"remoteEnv": {
+		"PATH": "/home/dmlauser/.dmla:${containerEnv:PATH}"
+	},
 	"customizations": {
 		"vscode": {
 			"extensions": [
